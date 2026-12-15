@@ -1,0 +1,9 @@
+.venv/
+mac/tv/
+ios/build/
+__pycache__/
+*.pyc
+xcuserdata/
+DerivedData/
+.DS_Store
+Thumbs.db
